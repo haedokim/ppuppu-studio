@@ -1,0 +1,797 @@
+{
+ "id": "ko007",
+ "subject": "ko",
+ "hero": "ele",
+ "title": "끼익 쿵! 시소의 ㅅ",
+ "cover": "content/chars/ele/happy.webp",
+ "coloring": "content/ep/ko007/img/coloring.webp",
+ "color": "#d8f0c0",
+ "lesson": "같이 놀고 싶으면 '나도 같이 할래!' 말해요",
+ "goals": [
+  "한글: ㅅ 모양과 소리 (시옷, 시소의 시옷)",
+  "한글: ㅂ 다시 보기 — ㅅ·ㅂ 구별 (보기 2개)",
+  "숫자 하나~셋 세기, 한쪽이 쿵 내려가면 반대쪽이 슝 올라가요",
+  "맛보기: 음절 박자 시-소, 따라 말하기 '나도 같이 할래!', Up! · Down!",
+  "교훈: 같이 놀고 싶으면 '나도 같이 할래!' 말하기"
+ ],
+ "dev": [
+  "인지",
+  "언어",
+  "소근육",
+  "사회성"
+ ],
+ "scenes": [
+  {
+   "bg": "content/bg/forest_day.webp",
+   "actors": [
+    {
+     "id": "seesaw_leaves",
+     "e": "content/ep/ko007/img/seesaw_leaves.webp",
+     "x": 30,
+     "y": 44,
+     "s": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/think.webp",
+     "x": 4,
+     "y": 36,
+     "s": 38,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narr",
+     "t": "들썩들썩! 낙엽 더미가 움직여요.",
+     "sfx": "rustle"
+    },
+    {
+     "who": "mon",
+     "t": "뭐가 숨어 있지?"
+    },
+    {
+     "who": "mon",
+     "t": "서준아, 낙엽을 톡톡 치워 줘!"
+    }
+   ],
+   "act": {
+    "type": "tapN",
+    "target": "seesaw_leaves",
+    "n": 3,
+    "reveal": "content/ep/ko007/img/seesaw.webp",
+    "prompt": "낙엽 더미를 톡톡톡, 세 번!",
+    "sfx": "rustle",
+    "say": [
+     [
+      "짠! 시소다!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/forest_day.webp",
+   "actors": [
+    {
+     "id": "seesaw",
+     "e": "content/ep/ko007/img/seesaw_tilt.webp",
+     "x": 22,
+     "y": 46,
+     "s": 34,
+     "anim": "none"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/happy.webp",
+     "x": 16,
+     "y": 30,
+     "s": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/think.webp",
+     "x": 70,
+     "y": 40,
+     "s": 38,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "mon",
+     "t": "내가 먼저! 쿵!",
+     "sfx": "thud",
+     "mood": "happy"
+    },
+    {
+     "who": "mon",
+     "t": "어? 왜 안 올라가?"
+    },
+    {
+     "who": "ele",
+     "t": "시-소! 짝짝.",
+     "sfx": "clap"
+    },
+    {
+     "who": "ele",
+     "t": "쓱쓱! 시소의 시, 시옷이야.",
+     "sfx": "brush"
+    }
+   ],
+   "act": {
+    "type": "choose",
+    "prompt": "받침처럼 뾰족! 시옷은 어느 거야?",
+    "options": [
+     {
+      "e": "ㅅ"
+     },
+     {
+      "e": "ㅂ"
+     }
+    ],
+    "answer": 0,
+    "wrong": [
+     [
+      "그건 비읍! 버스의 비읍.",
+      "ko"
+     ]
+    ],
+    "say": [
+     [
+      "맞아! 시옷! 시소의 시옷!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/forest_day.webp",
+   "actors": [
+    {
+     "id": "seesaw",
+     "e": "content/ep/ko007/img/seesaw_tilt.webp",
+     "x": 22,
+     "y": 46,
+     "s": 34,
+     "anim": "none"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/think.webp",
+     "x": 16,
+     "y": 30,
+     "s": 30,
+     "anim": "none"
+    },
+    {
+     "id": "pp",
+     "e": "pp_think",
+     "x": 44,
+     "y": 14,
+     "s": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/think.webp",
+     "x": 74,
+     "y": 40,
+     "s": 34,
+     "anim": "peek"
+    },
+    {
+     "id": "bush",
+     "e": "content/ep/en002/img/bush.webp",
+     "x": 70,
+     "y": 58,
+     "s": 30,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "pp",
+     "t": "시소는 반대쪽에 친구가 있어야 해."
+    },
+    {
+     "who": "ele",
+     "t": "나도…"
+    },
+    {
+     "who": "pp",
+     "t": "코코, 크게 말해 볼까?"
+    },
+    {
+     "who": "ele",
+     "t": "나도 같이 할래!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "content/bg/forest_day.webp",
+   "actors": [
+    {
+     "id": "seesaw",
+     "e": "content/ep/ko007/img/seesaw_tilt.webp",
+     "x": 22,
+     "y": 46,
+     "s": 34,
+     "anim": "none",
+     "flip": true
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/jump.webp",
+     "x": 14,
+     "y": 14,
+     "s": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/happy.webp",
+     "x": 56,
+     "y": 36,
+     "s": 34,
+     "anim": "none"
+    },
+    {
+     "id": "pp",
+     "e": "pp_clap",
+     "x": 80,
+     "y": 40,
+     "s": 28,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "mon",
+     "t": "좋아! 같이 하자!",
+     "mood": "happy"
+    },
+    {
+     "who": "narr",
+     "t": "코코가 반대쪽에 쿵!",
+     "sfx": "thud"
+    },
+    {
+     "who": "narr",
+     "t": "키키가 슝~ 올라가요!",
+     "sfx": "boing"
+    },
+    {
+     "who": "mon",
+     "t": "우와아! 깜짝이야! 손잡이 꼭!",
+     "mood": "happy"
+    }
+   ],
+   "act": {
+    "type": "face",
+    "face": "surprise",
+    "e": "content/ep/ko007/img/surprise_kiki.webp",
+    "prompt": "키키처럼 깜짝! 눈 동그랗게, 입은 오!",
+    "say": [
+     [
+      "찰칵! 깜짝 얼굴이야!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/forest_day.webp",
+   "actors": [
+    {
+     "id": "seesaw",
+     "e": "content/ep/ko007/img/seesaw_tilt.webp",
+     "x": 22,
+     "y": 46,
+     "s": 34,
+     "anim": "none",
+     "flip": true
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/jump.webp",
+     "x": 14,
+     "y": 14,
+     "s": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/think.webp",
+     "x": 56,
+     "y": 36,
+     "s": 34,
+     "anim": "none"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/happy.webp",
+     "x": 80,
+     "y": 50,
+     "s": 26,
+     "anim": "bob"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/happy.webp",
+     "x": 82,
+     "y": 10,
+     "s": 20,
+     "anim": "bob"
+    },
+    {
+     "id": "frog",
+     "e": "content/chars/frog/happy.webp",
+     "x": 2,
+     "y": 66,
+     "s": 24,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "ele",
+     "t": "어? 이번엔 키키가 안 내려와."
+    },
+    {
+     "who": "mon",
+     "t": "누가 내 쪽에 와 줄래?"
+    },
+    {
+     "who": "peng",
+     "t": "나도 같이 할래!",
+     "mood": "happy"
+    },
+    {
+     "who": "bee",
+     "t": "붕붕~ 나도!",
+     "sfx": "buzz"
+    }
+   ],
+   "act": {
+    "type": "tapAll",
+    "targets": [
+     "peng",
+     "bee",
+     "frog"
+    ],
+    "count": true,
+    "names": {
+     "peng": "차차",
+     "bee": "비비",
+     "frog": "포포"
+    },
+    "prompt": "서준아, 친구들을 톡톡 불러 줘!",
+    "sfx": "pok",
+    "say": [
+     [
+      "끼익~ 쿵! 같이 하니까 움직여!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/forest_day.webp",
+   "actors": [
+    {
+     "id": "seesaw",
+     "e": "content/ep/ko007/img/seesaw.webp",
+     "x": 22,
+     "y": 48,
+     "s": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/happy.webp",
+     "x": 14,
+     "y": 30,
+     "s": 26,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/happy.webp",
+     "x": 54,
+     "y": 30,
+     "s": 28,
+     "anim": "bob"
+    },
+    {
+     "id": "frog",
+     "e": "content/chars/frog/sing.webp",
+     "x": 76,
+     "y": 52,
+     "s": 26,
+     "anim": "bob"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/happy.webp",
+     "x": 2,
+     "y": 60,
+     "s": 24,
+     "anim": "bob"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/happy.webp",
+     "x": 40,
+     "y": 6,
+     "s": 18,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "peng",
+     "t": "올라가면…"
+    },
+    {
+     "who": "peng",
+     "t": "Up!",
+     "lang": "en",
+     "sfx": "boing"
+    },
+    {
+     "who": "peng",
+     "t": "내려가면…"
+    },
+    {
+     "who": "peng",
+     "t": "Down!",
+     "lang": "en",
+     "sfx": "thud"
+    },
+    {
+     "who": "frog",
+     "t": "개굴개굴, 같이 하고 싶을 땐…",
+     "sfx": "frog"
+    },
+    {
+     "who": "frog",
+     "t": "나도 같이 할래!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "content/bg/forest_day.webp",
+   "actors": [
+    {
+     "id": "seesaw",
+     "e": "content/ep/ko007/img/seesaw.webp",
+     "x": 40,
+     "y": 52,
+     "s": 28,
+     "anim": "none"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/happy.webp",
+     "x": 2,
+     "y": 38,
+     "s": 42,
+     "anim": "bob"
+    },
+    {
+     "id": "pp",
+     "e": "pp_clap",
+     "x": 78,
+     "y": 40,
+     "s": 30,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "ele",
+     "t": "시옷! 시소의 시옷!"
+    },
+    {
+     "who": "ele",
+     "t": "시소 받침처럼 뾰족, 같이 써 볼까?"
+    }
+   ],
+   "act": {
+    "type": "trace",
+    "letter": "ㅅ",
+    "n": 2,
+    "prompt": "손가락으로 시옷을 두 번 따라 써 봐!",
+    "say": [
+     [
+      "우아! 시옷! 시소의 시옷!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/forest_day.webp",
+   "actors": [
+    {
+     "id": "seesaw",
+     "e": "content/ep/ko007/img/seesaw.webp",
+     "x": 30,
+     "y": 50,
+     "s": 30,
+     "anim": "none"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/wave.webp",
+     "x": 2,
+     "y": 40,
+     "s": 38,
+     "anim": "bob"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/happy.webp",
+     "x": 26,
+     "y": 20,
+     "s": 26,
+     "anim": "bob"
+    },
+    {
+     "id": "pp",
+     "e": "pp_wave",
+     "x": 46,
+     "y": 24,
+     "s": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/wave.webp",
+     "x": 64,
+     "y": 52,
+     "s": 26,
+     "anim": "bob"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/wave.webp",
+     "x": 70,
+     "y": 8,
+     "s": 20,
+     "anim": "bob"
+    },
+    {
+     "id": "frog",
+     "e": "content/chars/frog/wave.webp",
+     "x": 82,
+     "y": 60,
+     "s": 24,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "ele",
+     "t": "코로 쓱쓱, 글자 완성!",
+     "sfx": "brush",
+     "mood": "happy"
+    },
+    {
+     "who": "ele",
+     "t": "같이 놀고 싶으면 '나도 같이 할래!' 말해요.",
+     "mood": "happy"
+    },
+    {
+     "who": "mon",
+     "t": "코코랑 타니까 더 신나!",
+     "mood": "happy"
+    },
+    {
+     "who": "pp",
+     "t": "오늘도 같이 해서 즐거웠어!",
+     "mood": "happy"
+    },
+    {
+     "who": "peng",
+     "t": "Bye!",
+     "lang": "en"
+    },
+    {
+     "who": "pp",
+     "t": "오늘은 여기까지! 안녕!"
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "content/ep/ko007/voice.mp3",
+  "clips": {
+   "ko|들썩들썩! 낙엽 더미가 움직여요.": [
+    0.3,
+    5.189
+   ],
+   "ko|뭐가 숨어 있지?": [
+    5.789,
+    1.586
+   ],
+   "ko|서준아, 낙엽을 톡톡 치워 줘!": [
+    7.675,
+    3.919
+   ],
+   "ko|낙엽 더미를 톡톡톡, 세 번!": [
+    11.894,
+    4.31
+   ],
+   "ko|짠! 시소다!": [
+    16.503,
+    2.021
+   ],
+   "ko|내가 먼저! 쿵!": [
+    18.824,
+    2.618
+   ],
+   "ko|어? 왜 안 올라가?": [
+    21.742,
+    2.781
+   ],
+   "ko|시-소! 짝짝.": [
+    24.823,
+    2.081
+   ],
+   "ko|쓱쓱! 시소의 시, 시옷이야.": [
+    27.204,
+    5.034
+   ],
+   "ko|받침처럼 뾰족! 시옷은 어느 거야?": [
+    32.538,
+    4.968
+   ],
+   "ko|맞아! 시옷! 시소의 시옷!": [
+    37.806,
+    4.423
+   ],
+   "ko|그건 비읍! 버스의 비읍.": [
+    42.529,
+    4.024
+   ],
+   "ko|시소는 반대쪽에 친구가 있어야 해.": [
+    46.853,
+    4.131
+   ],
+   "ko|나도…": [
+    51.284,
+    1.435
+   ],
+   "ko|코코, 크게 말해 볼까?": [
+    53.019,
+    2.019
+   ],
+   "ko|나도 같이 할래!": [
+    55.339,
+    2.082
+   ],
+   "ko|좋아! 같이 하자!": [
+    57.721,
+    2.154
+   ],
+   "ko|코코가 반대쪽에 쿵!": [
+    60.174,
+    3.68
+   ],
+   "ko|키키가 슝~ 올라가요!": [
+    64.154,
+    4.439
+   ],
+   "ko|우와아! 깜짝이야! 손잡이 꼭!": [
+    68.894,
+    3.946
+   ],
+   "ko|키키처럼 깜짝! 눈 동그랗게, 입은 오!": [
+    73.14,
+    6.754
+   ],
+   "ko|찰칵! 깜짝 얼굴이야!": [
+    80.194,
+    2.507
+   ],
+   "ko|어? 이번엔 키키가 안 내려와.": [
+    83.001,
+    3.908
+   ],
+   "ko|누가 내 쪽에 와 줄래?": [
+    87.209,
+    2.542
+   ],
+   "ko|붕붕~ 나도!": [
+    90.05,
+    2.419
+   ],
+   "ko|서준아, 친구들을 톡톡 불러 줘!": [
+    92.77,
+    3.753
+   ],
+   "ko|끼익~ 쿵! 같이 하니까 움직여!": [
+    96.823,
+    5.265
+   ],
+   "ko|차차!": [
+    102.388,
+    1.004
+   ],
+   "ko|비비!": [
+    103.692,
+    0.62
+   ],
+   "ko|포포!": [
+    104.613,
+    1.324
+   ],
+   "ko|올라가면…": [
+    106.237,
+    2.717
+   ],
+   "en|Up!": [
+    109.253,
+    0.575
+   ],
+   "ko|내려가면…": [
+    110.129,
+    1.918
+   ],
+   "en|Down!": [
+    112.347,
+    1.029
+   ],
+   "ko|개굴개굴, 같이 하고 싶을 땐…": [
+    113.677,
+    3.425
+   ],
+   "ko|시옷! 시소의 시옷!": [
+    117.402,
+    3.534
+   ],
+   "ko|시소 받침처럼 뾰족, 같이 써 볼까?": [
+    121.236,
+    5.264
+   ],
+   "ko|손가락으로 시옷을 두 번 따라 써 봐!": [
+    126.8,
+    4.279
+   ],
+   "ko|우아! 시옷! 시소의 시옷!": [
+    131.379,
+    4.174
+   ],
+   "ko|코로 쓱쓱, 글자 완성!": [
+    135.853,
+    4.614
+   ],
+   "ko|같이 놀고 싶으면 '나도 같이 할래!' 말해요.": [
+    140.767,
+    4.864
+   ],
+   "ko|코코랑 타니까 더 신나!": [
+    145.93,
+    2.867
+   ],
+   "ko|오늘도 같이 해서 즐거웠어!": [
+    149.097,
+    3.715
+   ],
+   "en|Bye!": [
+    153.112,
+    1.027
+   ],
+   "ko|오늘은 여기까지! 안녕!": [
+    154.439,
+    3.72
+   ]
+  }
+ }
+}

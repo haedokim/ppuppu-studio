@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "id": "ko007",
+   "file": "ep/ko007/episode.json",
+   "subject": "ko",
+   "date": "2026-12-08",
+   "open": "2026-12-08T23:17"
+  },
+  {
    "id": "ko006",
    "file": "ep/ko006/episode.json",
    "subject": "ko",
@@ -176,5 +183,5 @@
    "date": "2026-10-25"
   }
  ],
- "updated": "2026-11-20T20:24:50"
+ "updated": "2026-12-08T23:17:59"
 }
