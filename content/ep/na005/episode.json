@@ -1,0 +1,773 @@
+{
+ "id": "na005",
+ "subject": "na",
+ "hero": "bee",
+ "title": "착! 초록 조개의 비밀",
+ "cover": "content/chars/bee/happy.webp",
+ "coloring": "content/ep/na005/img/coloring.webp",
+ "color": "#c5ec9a",
+ "lesson": "식물 친구도 살살 아껴 줘요",
+ "goals": [
+  "자연: 파리지옥 — 조개 같은 잎 두 장, 안쪽 털에 톡 닿으면 착! 닫혀요",
+  "자연: 자꾸 닫으면 힘들어하고, 쉬면 다시 쩍 열려요",
+  "자연: 끈끈이주걱 — 반짝 이슬 잎, 파리지옥과 구별하기",
+  "숫자 하나~셋 세기",
+  "따라 말하기: 살살, 살살!",
+  "맛보기 영어: Snap! · Bye!",
+  "교훈: 식물 친구도 살살 아껴 줘요"
+ ],
+ "dev": [
+  "인지",
+  "소근육",
+  "대근육",
+  "언어",
+  "사회성"
+ ],
+ "scenes": [
+  {
+   "bg": "content/ep/na005/img/bg_pond.webp",
+   "actors": [
+    {
+     "id": "flytrap",
+     "e": "content/ep/na005/img/flytrap_open.webp",
+     "x": 38,
+     "y": 40,
+     "s": 44,
+     "anim": "bob"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/think.webp",
+     "x": 6,
+     "y": 42,
+     "s": 40,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narr",
+     "t": "어? 연못가에 초록 조개가 쩍!",
+     "sfx": "pop"
+    },
+    {
+     "who": "peng",
+     "t": "조개다! 바다 조개가 왜 여기 있지?"
+    },
+    {
+     "who": "peng",
+     "t": "서준아, 톡 건드려 볼래?"
+    }
+   ],
+   "act": {
+    "type": "tap",
+    "target": "flytrap",
+    "prompt": "초록 조개를 톡 눌러 봐!",
+    "sfx": "snap",
+    "reveal": "content/ep/na005/img/flytrap_closed.webp",
+    "say": [
+     [
+      "착! 조개가 닫혔다!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/ep/na005/img/bg_pond.webp",
+   "actors": [
+    {
+     "id": "flytrap",
+     "e": "content/ep/na005/img/flytrap_open.webp",
+     "x": 38,
+     "y": 46,
+     "s": 38,
+     "anim": "none"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/happy.webp",
+     "x": 4,
+     "y": 46,
+     "s": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/think.webp",
+     "x": 40,
+     "y": 4,
+     "s": 26,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/think.webp",
+     "x": 70,
+     "y": 44,
+     "s": 38,
+     "anim": "bob"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/jump.webp",
+     "x": 72,
+     "y": 2,
+     "s": 34,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "peng",
+     "t": "으앗, 깜짝이야!",
+     "mood": "happy"
+    },
+    {
+     "who": "bee",
+     "t": "붕붕~ 이건 왜 그럴까?",
+     "sfx": "buzz"
+    },
+    {
+     "who": "ele",
+     "t": "조개가 아니야. 풀이야, 파리지옥!"
+    },
+    {
+     "who": "ele",
+     "t": "안에 작은 털이 있어. 톡 닿으면 착!",
+     "sfx": "snap"
+    },
+    {
+     "who": "mon",
+     "t": "두 팔 쩍! 손뼉 착! 세 번 해 보자!",
+     "sfx": "snap"
+    }
+   ],
+   "act": {
+    "type": "move",
+    "cam": "clap",
+    "n": 3,
+    "prompt": "두 팔 쩍 벌리고… 착!",
+    "say": [
+     [
+      "착! 착! 착! 파리지옥 손이다!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/ep/na005/img/bg_pond.webp",
+   "actors": [
+    {
+     "id": "flytrap",
+     "e": "content/ep/na005/img/flytrap_tired.webp",
+     "x": 38,
+     "y": 48,
+     "s": 36,
+     "anim": "none"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/sad.webp",
+     "x": 6,
+     "y": 44,
+     "s": 38,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/think.webp",
+     "x": 70,
+     "y": 44,
+     "s": 38,
+     "anim": "bob"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/think.webp",
+     "x": 42,
+     "y": 6,
+     "s": 24,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "peng",
+     "t": "착! 은 영어로…"
+    },
+    {
+     "who": "peng",
+     "t": "Snap!",
+     "lang": "en",
+     "sfx": "snap"
+    },
+    {
+     "who": "peng",
+     "t": "재밌다! 또 착! 또 착!",
+     "sfx": "snap",
+     "mood": "happy"
+    },
+    {
+     "who": "narr",
+     "t": "어? 잎이 축 늘어졌어요."
+    },
+    {
+     "who": "ele",
+     "t": "자꾸 닫으면 힘들어해."
+    },
+    {
+     "who": "peng",
+     "t": "미안해, 파리지옥아…",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "content/ep/na005/img/bg_pond.webp",
+   "actors": [
+    {
+     "id": "flytrap",
+     "e": "content/ep/na005/img/flytrap_tired.webp",
+     "x": 40,
+     "y": 54,
+     "s": 32,
+     "anim": "none"
+    },
+    {
+     "id": "fly1",
+     "e": "content/ep/mo002/img/fly.webp",
+     "x": 14,
+     "y": 10,
+     "s": 16,
+     "anim": "bob"
+    },
+    {
+     "id": "fly2",
+     "e": "content/ep/mo002/img/fly.webp",
+     "x": 44,
+     "y": 22,
+     "s": 16,
+     "anim": "bob",
+     "flip": true
+    },
+    {
+     "id": "fly3",
+     "e": "content/ep/mo002/img/fly.webp",
+     "x": 76,
+     "y": 8,
+     "s": 16,
+     "anim": "bob"
+    },
+    {
+     "id": "pp",
+     "e": "pp_wave",
+     "x": 2,
+     "y": 46,
+     "s": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "frog",
+     "e": "content/chars/frog/sing.webp",
+     "x": 74,
+     "y": 52,
+     "s": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/think.webp",
+     "x": 62,
+     "y": 30,
+     "s": 22,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "pp",
+     "t": "괜찮아! 이제 쉬게 해 주자."
+    },
+    {
+     "who": "frog",
+     "t": "살살, 살살!"
+    },
+    {
+     "who": "narr",
+     "t": "윙윙~ 꼬마 파리가 날아와요.",
+     "sfx": "buzz"
+    },
+    {
+     "who": "bee",
+     "t": "파리지옥은 지금 쉬는 중이야."
+    }
+   ],
+   "act": {
+    "type": "tapAll",
+    "targets": [
+     "fly1",
+     "fly2",
+     "fly3"
+    ],
+    "count": true,
+    "prompt": "서준아, 훠이~ 보내 줄래?",
+    "sfx": "swoosh",
+    "say": [
+     [
+      "훠이~ 저기 꽃밭 가서 놀아~",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/ep/na005/img/bg_pond.webp",
+   "actors": [
+    {
+     "id": "flytrap",
+     "e": "content/ep/na005/img/flytrap_tired.webp",
+     "x": 18,
+     "y": 54,
+     "s": 30,
+     "anim": "none"
+    },
+    {
+     "id": "sundew",
+     "e": "content/ep/na005/img/sundew.webp",
+     "x": 54,
+     "y": 44,
+     "s": 40,
+     "anim": "none"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/happy.webp",
+     "x": 52,
+     "y": 16,
+     "s": 24,
+     "anim": "bob"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/happy.webp",
+     "x": 2,
+     "y": 30,
+     "s": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/think.webp",
+     "x": 78,
+     "y": 46,
+     "s": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "frog",
+     "e": "content/chars/frog/happy.webp",
+     "x": 32,
+     "y": 64,
+     "s": 26,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "bee",
+     "t": "붕붕~ 여기 반짝반짝 풀이 있어!",
+     "sfx": "bell",
+     "mood": "happy"
+    },
+    {
+     "who": "mon",
+     "t": "길쭉길쭉, 지렁이 같아!"
+    },
+    {
+     "who": "ele",
+     "t": "끈끈이주걱이야. 끈끈 이슬이 반짝!",
+     "sfx": "bell"
+    }
+   ],
+   "act": {
+    "type": "choose",
+    "prompt": "끈끈이주걱은 어느 거야?",
+    "options": [
+     {
+      "e": "content/ep/na005/img/flytrap_open.webp"
+     },
+     {
+      "e": "content/ep/na005/img/sundew.webp"
+     }
+    ],
+    "answer": 1,
+    "say": [
+     [
+      "맞아! 반짝반짝 끈끈이주걱!",
+      "ko"
+     ],
+     [
+      "끈끈이주걱도 살살, 살살!",
+      "ko"
+     ]
+    ],
+    "wrong": [
+     [
+      "그건 파리지옥! 반짝 이슬을 찾아봐.",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/ep/na005/img/bg_pond.webp",
+   "actors": [
+    {
+     "id": "flytrap",
+     "e": "content/ep/na005/img/flytrap_open.webp",
+     "x": 36,
+     "y": 54,
+     "s": 34,
+     "anim": "none"
+    },
+    {
+     "id": "flower",
+     "e": "content/ep/na005/img/flytrap_flower.webp",
+     "x": 31,
+     "y": 35,
+     "s": 50,
+     "anim": "none"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/think.webp",
+     "x": 54,
+     "y": 16,
+     "s": 24,
+     "anim": "bob"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/happy.webp",
+     "x": 4,
+     "y": 46,
+     "s": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "frog",
+     "e": "content/chars/frog/happy.webp",
+     "x": 76,
+     "y": 54,
+     "s": 28,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narr",
+     "t": "쉿… 해님 아래 푹 쉬었더니,"
+    },
+    {
+     "who": "narr",
+     "t": "쩍! 잎이 다시 열렸어요.",
+     "sfx": "pop"
+    },
+    {
+     "who": "peng",
+     "t": "와! 푹 쉬었구나!",
+     "mood": "happy"
+    },
+    {
+     "who": "bee",
+     "t": "어? 꼭대기에 꽃이 있어!",
+     "sfx": "buzz"
+    }
+   ],
+   "act": {
+    "type": "tapN",
+    "target": "flower",
+    "n": 3,
+    "prompt": "톡톡톡, 꽃아 피어라!",
+    "sfx": "pop",
+    "say": [
+     [
+      "활짝! 하얀 꽃이야!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/ep/na005/img/bg_pond.webp",
+   "actors": [
+    {
+     "id": "flytrap",
+     "e": "content/ep/na005/img/flytrap_open.webp",
+     "x": 38,
+     "y": 56,
+     "s": 30,
+     "anim": "none"
+    },
+    {
+     "id": "flower",
+     "e": "content/ep/na005/img/flytrap_flower.webp",
+     "x": 33,
+     "y": 36,
+     "s": 48,
+     "anim": "none"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/happy.webp",
+     "x": 56,
+     "y": 22,
+     "s": 22,
+     "anim": "bob"
+    },
+    {
+     "id": "frog",
+     "e": "content/chars/frog/sing.webp",
+     "x": 4,
+     "y": 54,
+     "s": 28,
+     "anim": "bob"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/wave.webp",
+     "x": 72,
+     "y": 50,
+     "s": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "pp",
+     "e": "pp_clap",
+     "x": 16,
+     "y": 30,
+     "s": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/happy.webp",
+     "x": 84,
+     "y": 40,
+     "s": 28,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "bee",
+     "t": "붕붕~ 꿀벌은 꽃에 놀러 가!",
+     "sfx": "buzz",
+     "mood": "happy"
+    },
+    {
+     "who": "bee",
+     "t": "식물 친구도 살살 아껴 줘요.",
+     "mood": "happy"
+    },
+    {
+     "who": "frog",
+     "t": "이번엔 서준이 차례! 식물 친구는…",
+     "mood": "happy"
+    },
+    {
+     "who": "pp",
+     "t": "살살, 살살!",
+     "sfx": "clap",
+     "mood": "happy"
+    },
+    {
+     "who": "peng",
+     "t": "Bye!",
+     "lang": "en",
+     "mood": "happy"
+    },
+    {
+     "who": "pp",
+     "t": "오늘은 여기까지! 안녕!",
+     "mood": "happy"
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "content/ep/na005/voice.mp3",
+  "clips": {
+   "ko|어? 연못가에 초록 조개가 쩍!": [
+    0.3,
+    5.069
+   ],
+   "ko|조개다! 바다 조개가 왜 여기 있지?": [
+    5.669,
+    5.025
+   ],
+   "ko|서준아, 톡 건드려 볼래?": [
+    10.994,
+    2.954
+   ],
+   "ko|초록 조개를 톡 눌러 봐!": [
+    14.248,
+    2.721
+   ],
+   "ko|착! 조개가 닫혔다!": [
+    17.269,
+    2.372
+   ],
+   "ko|으앗, 깜짝이야!": [
+    19.941,
+    2.316
+   ],
+   "ko|붕붕~ 이건 왜 그럴까?": [
+    22.557,
+    3.301
+   ],
+   "ko|조개가 아니야. 풀이야, 파리지옥!": [
+    26.158,
+    3.729
+   ],
+   "ko|안에 작은 털이 있어. 톡 닿으면 착!": [
+    30.187,
+    4.975
+   ],
+   "ko|두 팔 쩍! 손뼉 착! 세 번 해 보자!": [
+    35.462,
+    5.029
+   ],
+   "ko|두 팔 쩍 벌리고… 착!": [
+    40.791,
+    3.393
+   ],
+   "ko|착! 착! 착! 파리지옥 손이다!": [
+    44.485,
+    4.279
+   ],
+   "ko|착! 은 영어로…": [
+    49.064,
+    2.171
+   ],
+   "en|Snap!": [
+    51.535,
+    0.986
+   ],
+   "ko|재밌다! 또 착! 또 착!": [
+    52.821,
+    3.91
+   ],
+   "ko|어? 잎이 축 늘어졌어요.": [
+    57.031,
+    4.856
+   ],
+   "ko|자꾸 닫으면 힘들어해.": [
+    62.188,
+    3.319
+   ],
+   "ko|미안해, 파리지옥아…": [
+    65.806,
+    2.557
+   ],
+   "ko|괜찮아! 이제 쉬게 해 주자.": [
+    68.664,
+    3.442
+   ],
+   "ko|살살, 살살!": [
+    72.406,
+    2.691
+   ],
+   "ko|윙윙~ 꼬마 파리가 날아와요.": [
+    75.397,
+    4.205
+   ],
+   "ko|파리지옥은 지금 쉬는 중이야.": [
+    79.903,
+    3.684
+   ],
+   "ko|서준아, 훠이~ 보내 줄래?": [
+    83.886,
+    3.249
+   ],
+   "ko|훠이~ 저기 꽃밭 가서 놀아~": [
+    87.436,
+    3.39
+   ],
+   "ko|붕붕~ 여기 반짝반짝 풀이 있어!": [
+    91.126,
+    4.955
+   ],
+   "ko|길쭉길쭉, 지렁이 같아!": [
+    96.381,
+    2.795
+   ],
+   "ko|끈끈이주걱이야. 끈끈 이슬이 반짝!": [
+    99.476,
+    3.732
+   ],
+   "ko|끈끈이주걱은 어느 거야?": [
+    103.508,
+    2.335
+   ],
+   "ko|맞아! 반짝반짝 끈끈이주걱!": [
+    106.143,
+    3.572
+   ],
+   "ko|끈끈이주걱도 살살, 살살!": [
+    110.015,
+    3.931
+   ],
+   "ko|그건 파리지옥! 반짝 이슬을 찾아봐.": [
+    114.247,
+    4.77
+   ],
+   "ko|쉿… 해님 아래 푹 쉬었더니,": [
+    119.317,
+    4.113
+   ],
+   "ko|쩍! 잎이 다시 열렸어요.": [
+    123.729,
+    3.776
+   ],
+   "ko|와! 푹 쉬었구나!": [
+    127.805,
+    2.93
+   ],
+   "ko|어? 꼭대기에 꽃이 있어!": [
+    131.035,
+    4.106
+   ],
+   "ko|톡톡톡, 꽃아 피어라!": [
+    135.441,
+    3.135
+   ],
+   "ko|활짝! 하얀 꽃이야!": [
+    138.877,
+    2.638
+   ],
+   "ko|붕붕~ 꿀벌은 꽃에 놀러 가!": [
+    141.814,
+    3.902
+   ],
+   "ko|식물 친구도 살살 아껴 줘요.": [
+    146.016,
+    3.87
+   ],
+   "ko|이번엔 서준이 차례! 식물 친구는…": [
+    150.187,
+    4.096
+   ],
+   "en|Bye!": [
+    154.583,
+    1.327
+   ],
+   "ko|오늘은 여기까지! 안녕!": [
+    156.21,
+    3.557
+   ]
+  }
+ }
+}
