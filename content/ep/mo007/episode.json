@@ -1,0 +1,643 @@
+{
+ "id": "mo007",
+ "subject": "mo",
+ "hero": "mon",
+ "title": "뒤뚱뒤뚱 눈길 걸음",
+ "cover": "content/chars/mon/happy.webp",
+ "coloring": "content/ep/mo007/img/coloring.webp",
+ "color": "#cfe8ff",
+ "lesson": "미끄러운 눈길은 뛰지 않고 천천히 걸어요",
+ "goals": [
+  "운동: 펭귄처럼 뒤뚱뒤뚱 걷기 네 걸음 (카메라 waddle)",
+  "운동: 폭신한 눈 위에서 두 발 모아 폴짝 세 번 (카메라 jump)",
+  "안전: 미끄러운 눈길·반짝 얼음에서는 뛰지 않고 천천히, 뛰기 전 주변 보기",
+  "숫자 하나~넷 세기",
+  "따라 말하기: 뒤뚱뒤뚱 천천히!",
+  "맛보기 영어: Snow! · Bye!",
+  "교훈: 미끄러운 눈길은 뛰지 않고 천천히 걷기"
+ ],
+ "dev": [
+  "대근육",
+  "소근육",
+  "인지",
+  "언어",
+  "사회성",
+  "자조"
+ ],
+ "scenes": [
+  {
+   "bg": "content/bg/snow_day.webp",
+   "actors": [
+    {
+     "id": "mon",
+     "e": "content/ep/mo007/img/snowpile_tail.webp",
+     "x": 32,
+     "y": 34,
+     "s": 50,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "mon",
+     "t": "서준아, 도와줘! 꺼내 줘~",
+     "sfx": "plop"
+    },
+    {
+     "who": "narr",
+     "t": "어? 눈더미에서 꼬리가 살랑!"
+    },
+    {
+     "who": "narr",
+     "t": "누가 있을까? 톡 눌러 볼래?"
+    }
+   ],
+   "act": {
+    "type": "tap",
+    "target": "mon",
+    "prompt": "눈더미를 톡 눌러 봐!",
+    "sfx": "boing",
+    "reveal": "content/ep/mo007/img/kiki_snowhat.webp",
+    "say": [
+     [
+      "퐁! 키키다!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/snow_day.webp",
+   "actors": [
+    {
+     "id": "mon",
+     "e": "content/ep/mo007/img/kiki_snowhat.webp",
+     "x": 4,
+     "y": 34,
+     "s": 44,
+     "anim": "bob"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/happy.webp",
+     "x": 60,
+     "y": 40,
+     "s": 38,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "mon",
+     "t": "다다다 뛰다가 미끌, 폭!",
+     "sfx": "plop"
+    },
+    {
+     "who": "mon",
+     "t": "헤헤, 하나도 안 아파!",
+     "mood": "happy"
+    },
+    {
+     "who": "peng",
+     "t": "뛰면 미끌! 펭귄처럼 뒤뚱뒤뚱 천천히!",
+     "sfx": "penguin"
+    },
+    {
+     "who": "mon",
+     "t": "뒤로 한 걸음! 같이 해 보자!"
+    }
+   ],
+   "act": {
+    "type": "move",
+    "n": 4,
+    "cam": "waddle",
+    "prompt": "양팔 붙이고 뒤뚱, 뒤뚱!",
+    "sfx": "penguin",
+    "say": [
+     [
+      "뒤뚱뒤뚱, 하나도 안 미끄러워!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/snow_day.webp",
+   "actors": [
+    {
+     "id": "mon",
+     "e": "content/chars/mon/jump.webp",
+     "x": 4,
+     "y": 30,
+     "s": 42,
+     "anim": "bob"
+    },
+    {
+     "id": "ice",
+     "e": "content/ep/mo007/img/ice_patch.webp",
+     "x": 36,
+     "y": 72,
+     "s": 18,
+     "anim": "none"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/think.webp",
+     "x": 70,
+     "y": 40,
+     "s": 38,
+     "anim": "bob"
+    },
+    {
+     "id": "pp",
+     "e": "pp_wave",
+     "x": 42,
+     "y": 22,
+     "s": 34,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "ele",
+     "t": "반짝반짝 얼음은 미끌미끌해.",
+     "sfx": "bell"
+    },
+    {
+     "who": "mon",
+     "t": "이번엔 안 뛸래! 천천히~"
+    },
+    {
+     "who": "ele",
+     "t": "맞아, 뒤뚱뒤뚱 천천히!"
+    },
+    {
+     "who": "pp",
+     "t": "얼음은 피하고, 폭신한 눈에서 폴짝!",
+     "sfx": "boing"
+    }
+   ],
+   "act": {
+    "type": "move",
+    "n": 3,
+    "cam": "jump",
+    "prompt": "주변 보고, 두 발 모아 폴짝!",
+    "sfx": "boing",
+    "say": [
+     [
+      "폴짝폴짝! 눈 발자국이 콕콕!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/snow_day.webp",
+   "actors": [
+    {
+     "id": "frog",
+     "e": "content/chars/frog/sing.webp",
+     "x": 4,
+     "y": 46,
+     "s": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "snowball",
+     "e": "content/ep/mo007/img/snowball.webp",
+     "x": 40,
+     "y": 54,
+     "s": 18,
+     "anim": "none"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/happy.webp",
+     "x": 72,
+     "y": 44,
+     "s": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/happy.webp",
+     "x": 44,
+     "y": 6,
+     "s": 22,
+     "anim": "bob"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/happy.webp",
+     "x": 74,
+     "y": 2,
+     "s": 30,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "frog",
+     "t": "개굴! 다 같이 눈사람 만들자!",
+     "sfx": "frog"
+    },
+    {
+     "who": "peng",
+     "t": "하얀 눈은 영어로…"
+    },
+    {
+     "who": "peng",
+     "t": "Snow!",
+     "lang": "en",
+     "mood": "happy"
+    },
+    {
+     "who": "bee",
+     "t": "붕붕~ 데굴데굴 굴리면 커져!",
+     "sfx": "buzz"
+    }
+   ],
+   "act": {
+    "type": "tapN",
+    "target": "snowball",
+    "n": 3,
+    "prompt": "톡톡톡, 눈덩이 데굴데굴!",
+    "sfx": "pop",
+    "say": [
+     [
+      "와, 커다란 눈덩이!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/snow_day.webp",
+   "actors": [
+    {
+     "id": "snowman",
+     "e": "content/ep/mo007/img/snowman_wink.webp",
+     "x": 36,
+     "y": 22,
+     "s": 60,
+     "anim": "none"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/happy.webp",
+     "x": 66,
+     "y": 6,
+     "s": 22,
+     "anim": "bob"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/happy.webp",
+     "x": 2,
+     "y": 36,
+     "s": 40,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narr",
+     "t": "짠! 눈사람 완성!",
+     "sfx": "yay",
+     "mood": "happy"
+    },
+    {
+     "who": "bee",
+     "t": "붕붕~ 돌 눈도 콕콕 붙였어!",
+     "sfx": "buzz"
+    },
+    {
+     "who": "narr",
+     "t": "어? 눈사람이 찡긋!",
+     "sfx": "bell"
+    },
+    {
+     "who": "mon",
+     "t": "서준이도 찡긋 해 볼래?",
+     "mood": "happy"
+    }
+   ],
+   "act": {
+    "type": "face",
+    "face": "wink",
+    "e": "content/ep/mo007/img/snowman_wink.webp",
+    "prompt": "눈사람처럼 찡긋!",
+    "say": [
+     [
+      "찰칵! 눈사람이랑 찡긋!",
+      "ko"
+     ]
+    ]
+   }
+  },
+  {
+   "bg": "content/bg/snow_day.webp",
+   "actors": [
+    {
+     "id": "snowman",
+     "e": "content/ep/mo007/img/snowman_wink.webp",
+     "x": 38,
+     "y": 20,
+     "s": 50,
+     "anim": "none"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/happy.webp",
+     "x": 2,
+     "y": 34,
+     "s": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "frog",
+     "e": "content/chars/frog/sing.webp",
+     "x": 26,
+     "y": 60,
+     "s": 26,
+     "anim": "bob"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/happy.webp",
+     "x": 68,
+     "y": 44,
+     "s": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/happy.webp",
+     "x": 82,
+     "y": 30,
+     "s": 30,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "mon",
+     "t": "미끄러운 눈길은 뛰지 않고 천천히 걸어요.",
+     "mood": "happy"
+    },
+    {
+     "who": "frog",
+     "t": "서준아, 눈길에서는…?"
+    },
+    {
+     "who": "frog",
+     "t": "다 같이! 뒤뚱뒤뚱 천천히!",
+     "mood": "happy"
+    },
+    {
+     "who": "peng",
+     "t": "펭귄 걸음 최고!",
+     "sfx": "penguin",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "content/bg/snow_day.webp",
+   "actors": [
+    {
+     "id": "snowman",
+     "e": "content/ep/mo007/img/snowman_wink.webp",
+     "x": 40,
+     "y": 18,
+     "s": 46,
+     "anim": "none"
+    },
+    {
+     "id": "pp",
+     "e": "pp_clap",
+     "x": 22,
+     "y": 30,
+     "s": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "mon",
+     "e": "content/chars/mon/happy.webp",
+     "x": 64,
+     "y": 32,
+     "s": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "peng",
+     "e": "content/chars/peng/wave.webp",
+     "x": 82,
+     "y": 50,
+     "s": 28,
+     "anim": "bob"
+    },
+    {
+     "id": "ele",
+     "e": "content/chars/ele/wave.webp",
+     "x": 0,
+     "y": 44,
+     "s": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "bee",
+     "e": "content/chars/bee/wave.webp",
+     "x": 70,
+     "y": 4,
+     "s": 20,
+     "anim": "bob"
+    },
+    {
+     "id": "frog",
+     "e": "content/chars/frog/happy.webp",
+     "x": 30,
+     "y": 64,
+     "s": 24,
+     "anim": "bob"
+    }
+   ],
+   "lines": [
+    {
+     "who": "pp",
+     "t": "오늘도 같이 해서 즐거웠어!",
+     "mood": "happy"
+    },
+    {
+     "who": "mon",
+     "t": "헤헤, 이제 안 미끄러워!",
+     "mood": "happy"
+    },
+    {
+     "who": "peng",
+     "t": "Bye!",
+     "lang": "en",
+     "mood": "happy"
+    },
+    {
+     "who": "pp",
+     "t": "오늘은 여기까지! 안녕!",
+     "mood": "happy"
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "content/ep/mo007/voice.mp3",
+  "clips": {
+   "ko|서준아, 도와줘! 꺼내 줘~": [
+    0.3,
+    3.501
+   ],
+   "ko|어? 눈더미에서 꼬리가 살랑!": [
+    4.101,
+    4.557
+   ],
+   "ko|누가 있을까? 톡 눌러 볼래?": [
+    8.958,
+    4.463
+   ],
+   "ko|눈더미를 톡 눌러 봐!": [
+    13.721,
+    2.813
+   ],
+   "ko|퐁! 키키다!": [
+    16.834,
+    2.311
+   ],
+   "ko|다다다 뛰다가 미끌, 폭!": [
+    19.446,
+    3.733
+   ],
+   "ko|헤헤, 하나도 안 아파!": [
+    23.479,
+    2.673
+   ],
+   "ko|뛰면 미끌! 펭귄처럼 뒤뚱뒤뚱 천천히!": [
+    26.452,
+    6.032
+   ],
+   "ko|뒤로 한 걸음! 같이 해 보자!": [
+    32.783,
+    3.444
+   ],
+   "ko|양팔 붙이고 뒤뚱, 뒤뚱!": [
+    36.527,
+    3.604
+   ],
+   "ko|뒤뚱뒤뚱, 하나도 안 미끄러워!": [
+    40.431,
+    3.84
+   ],
+   "ko|반짝반짝 얼음은 미끌미끌해.": [
+    44.571,
+    4.011
+   ],
+   "ko|이번엔 안 뛸래! 천천히~": [
+    48.882,
+    4.781
+   ],
+   "ko|맞아, 뒤뚱뒤뚱 천천히!": [
+    53.964,
+    3.689
+   ],
+   "ko|얼음은 피하고, 폭신한 눈에서 폴짝!": [
+    57.953,
+    4.249
+   ],
+   "ko|주변 보고, 두 발 모아 폴짝!": [
+    62.501,
+    4.001
+   ],
+   "ko|폴짝폴짝! 눈 발자국이 콕콕!": [
+    66.803,
+    3.726
+   ],
+   "ko|개굴! 다 같이 눈사람 만들자!": [
+    70.828,
+    4.252
+   ],
+   "ko|하얀 눈은 영어로…": [
+    75.381,
+    2.709
+   ],
+   "en|Snow!": [
+    78.389,
+    1.658
+   ],
+   "ko|붕붕~ 데굴데굴 굴리면 커져!": [
+    80.347,
+    4.774
+   ],
+   "ko|톡톡톡, 눈덩이 데굴데굴!": [
+    85.421,
+    4.498
+   ],
+   "ko|와, 커다란 눈덩이!": [
+    90.219,
+    3.189
+   ],
+   "ko|짠! 눈사람 완성!": [
+    93.707,
+    3.457
+   ],
+   "ko|붕붕~ 돌 눈도 콕콕 붙였어!": [
+    97.464,
+    4.569
+   ],
+   "ko|어? 눈사람이 찡긋!": [
+    102.333,
+    4.253
+   ],
+   "ko|서준이도 찡긋 해 볼래?": [
+    106.887,
+    2.531
+   ],
+   "ko|눈사람처럼 찡긋!": [
+    109.718,
+    2.26
+   ],
+   "ko|찰칵! 눈사람이랑 찡긋!": [
+    112.279,
+    2.852
+   ],
+   "ko|미끄러운 눈길은 뛰지 않고 천천히 걸어요.": [
+    115.431,
+    4.936
+   ],
+   "ko|서준아, 눈길에서는…?": [
+    120.667,
+    2.588
+   ],
+   "ko|다 같이! 뒤뚱뒤뚱 천천히!": [
+    123.555,
+    4.904
+   ],
+   "ko|펭귄 걸음 최고!": [
+    128.759,
+    2.965
+   ],
+   "ko|오늘도 같이 해서 즐거웠어!": [
+    132.024,
+    3.404
+   ],
+   "ko|헤헤, 이제 안 미끄러워!": [
+    135.728,
+    3.457
+   ],
+   "en|Bye!": [
+    139.484,
+    1.268
+   ],
+   "ko|오늘은 여기까지! 안녕!": [
+    141.052,
+    3.674
+   ]
+  }
+ }
+}
